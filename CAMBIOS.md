@@ -50,6 +50,7 @@ Versión anterior: la del 27/10/2026 (commit `d2b1397`).
 
 ### Burbuja flotante
 - Se sumó Instagram y se corrigió la alineación de los botones.
+- Cerrada, ya no bloquea lo que tiene detrás. En celular tapaba la flecha y la pausa del carrusel.
 
 ### Pie de página
 - Enlace al Instagram de la empresa.
@@ -65,7 +66,7 @@ Versión anterior: la del 27/10/2026 (commit `d2b1397`).
 | Archivo | Versión en `index.html` |
 |---|---|
 | `index.html` | – |
-| `styles.css` | `?v=34` |
+| `styles.css` | `?v=35` |
 | `script.js` | `?v=23` |
 
 ### Imágenes nuevas que usa la página
